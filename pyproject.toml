@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "fluxer-bot"
+name = "fluxer_bot"
 version = "0.1.0"
 description = "An async Python library for Fluxer bots"
 readme = "README.md"

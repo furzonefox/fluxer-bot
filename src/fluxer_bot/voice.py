@@ -11,7 +11,7 @@ from typing import Any
 from .bot import Bot
 from .client import FluxerError
 
-logger = logging.getLogger("fluxer.voice")
+logger = logging.getLogger("fluxer_bot.voice")
 
 
 class VoiceClient:
