@@ -102,10 +102,9 @@ Voice media is delivered through LiveKit. `VoiceClient.play()` decodes audio to
 The HTTP API defaults to `https://fluxer.com/api`; pass `base_url` to `Bot` or
 `Client` to target another Fluxer instance.
 
-## Publishing
+## Creation
+This library has been created via Github's copilot and has not yet been fully tested of its capabilities.
+The repo has been created solely to publish it to PyPI for easy installation and usage.
 
-Releases are published to PyPI by the GitHub Actions workflow when a GitHub
-Release is published. Configure a pending PyPI trusted publisher for the
-`fluxer-bot` project with owner `furzonefox`, repository `fluxer-bot`,
-workflow `.github/workflows/publish.yml`, and environment `pypi`. Then publish
-a GitHub Release for the matching package version (for example, `v0.1.0`).
+If you don't trust what has been created or dislike AI, you're free to roam elsewhere: this has only been created for those who want to create Fluxer bots like they do on Discord.
+Mostly inspired by the `disnake` python package.
