@@ -1,9 +1,9 @@
 import unittest
 from typing import Optional, Union
 
-from fluxer import Bot, Cog
-from fluxer.commands import convert_arguments
-from fluxer.ext import commands
+from fluxer_bot import Bot, Cog
+from fluxer_bot.commands import convert_arguments
+from fluxer_bot.ext import commands
 
 
 class _FakeClient:
